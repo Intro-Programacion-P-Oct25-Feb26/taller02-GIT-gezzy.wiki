@@ -11,6 +11,8 @@ En el presente repositorio realizar la siguientes tareas:
 2. Crear un proyecto con el **IDE de programación Netbeans**, llamado **proyecto01**, el proyecto debe **ser ubicado en la carpeta** creada mediante el proceso de clonación.
 3. En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, **dentro del método main**, para que se presente dicha información al ejecutar el programa:
 
+(Al clonar la carpeta pude trabajar dentro del repositorio de la clase de git, posteriormente se creó el proyecto en netbeans y se ejecutó el comando print para escribir el mensaje a continuación)
+
 ```
 Ejemplo básico de Java
 Versionado a través de Git
@@ -21,6 +23,8 @@ Manejado desde GitHub
 ```java
 System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
 ```
+<img width="1989" height="965" alt="image" src="https://github.com/user-attachments/assets/f32b9d89-c543-412c-a642-e3277c3461f4" />
+
 
 4. Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
 5. Ejecutar el comando
@@ -48,6 +52,8 @@ git commit -a -m "primer commit"
 git push
 ```
 Es posible que deba usar el proceso de autenticación con el token (creado previamente)
+
+(Al ejecutar el comando status podemos verificar la salida de consola, es ahi cuando vemos que los cambios no se han subido por lo que tenemos que aplicar add, commit y finalmente push)
 
 9. Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, **debe revisar los casos previos**.
 
@@ -79,6 +85,8 @@ git commit -a -m "segundo commit"
 git push
 ```
 
+(Mismo procedimiento. NOTA: GUARDAR EN NETBEANS ANTES DE PROCEDER CON ADD, COMMIT Y PUSH)
+
 14. Verificar que el repositorio en su cuenta de github esté actualizado.
 
 15. Crear un proyecto con el **IDE de programación Netbeans**, llamado proyecto02, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
@@ -90,9 +98,13 @@ Versionado a través de Git
 Manejado desde GitHub
 Además se usar GitHubClassroom
 ```
+<img width="1838" height="943" alt="image" src="https://github.com/user-attachments/assets/5d86b158-589c-4676-87a3-011109369da0" />
+
 
 17. Regresar al git-bash (verificar que estemos dentro de la carpeta clonada)
 18. Ejecutar el comando
+
+<img width="1370" height="141" alt="image" src="https://github.com/user-attachments/assets/92d33278-58c6-4159-a8af-838300497d5e" />
 
 ```
 git status
@@ -116,6 +128,9 @@ git commit -a -m "tercer commit, trabajando con Git y GitHubClassroom"
 ```
 git push
 ```
+<img width="1378" height="965" alt="image" src="https://github.com/user-attachments/assets/f43f4aaa-578b-44e3-ba22-8a4e4f01edb5" />
+
+
 22. Verificar que el repositorio en su cuenta de **GitHub** esté actualizado.
 
 23. Simular un cambio remoto, para ello se generará un cambio directo en la plataforma GitHub
@@ -135,6 +150,12 @@ git push
 * Regresar a Git-Bash en tu máquina local (dentro de la carpeta clonada)
 * Analizar la salida en consola: Git mostrará que ha descargado un commit y ha fusionado (merged) los cambios en tu rama local.
 
+<img width="1356" height="324" alt="image" src="https://github.com/user-attachments/assets/7d229368-9eff-48e7-943a-9d6dea61f0c8" />
+
+
 25. Verificar la integración del Cambio
 
 * Abrir el archivo README.md y verificar que la línea que agregaste en GitHub
+
+<img width="2559" height="1599" alt="image" src="https://github.com/user-attachments/assets/6a3d8fdd-b9e8-4a94-82bb-035fe76e34b3" />
+
